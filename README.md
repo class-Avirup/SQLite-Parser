@@ -87,3 +87,31 @@ dot-commands; or
 CLI comments
 
 I will be creating dot commands like .dbinfo (type .help or .help TOPIC for knowing more)
+
+for .dbinfo we need:-
+
+database page size:  4096
+write format:        1
+read format:         1
+...
+number of tables:    5
+schema size:         330
+data version:        1
+
+This is basic parsing.Every SQLite database contains a single "schema table" that stores the schema for that database.The sqlite_schema table contains one row for each table, index, view, and trigger.For Minimal Viable SQLite we do not require index,view ,trigger
+
+Now we need to know the concept of b tree pages in SQLite .There are variants of Btree used in SQLite Tablebtree and indexbtree
+
+A b-tree page is divided into regions in the following order:
+
+The 100-byte database file header (found on page 1 only)
+The 8 or 12 byte b-tree page header
+The cell pointer array
+Unallocated space
+The cell content area
+The reserved region
+
+The page header appears directly after the file header.
+Now header is of size 100 so it reads the first 100 section of page which is the File Header.
+Next to File header is the Page Header for this Single page tables.
+Hence the BHeader file is attached below ![PAGE HEADER FORMAT](image.png)
