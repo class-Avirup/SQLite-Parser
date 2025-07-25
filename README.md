@@ -74,3 +74,16 @@ download them by running this script:
 If the script doesn't work for some reason, you can download the databases
 directly from
 [codecrafters-io/sample-sqlite-databases](https://github.com/codecrafters-io/sample-sqlite-databases).
+
+
+The main database file consists of one or more pages. The size of a page is a power of two between 512 and 65536 inclusive. All pages within the same database are the same size. The page size for a database file is determined by the 2-byte integer located at an offset of 16 bytes from the beginning of the database file.
+
+Pages are numbered beginning with 1. The maximum page number is 4294967294 (232 - 2). 
+
+The CLI's input is parsed into a sequence consisting of:
+
+SQL statements;
+dot-commands; or
+CLI comments
+
+I will be creating dot commands like .dbinfo (type .help or .help TOPIC for knowing more)
