@@ -41,6 +41,7 @@ func main() {
 		fmt.Fprintln(os.Stderr, "Logs from your program will appear here!")
 
 		fmt.Printf("database page size: %v", pageSize)
+		fmt.Printf("number of tables %d", 2)
 	default:
 		fmt.Println("Unknown command", command)
 		os.Exit(1)

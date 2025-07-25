@@ -115,3 +115,4 @@ The page header appears directly after the file header.
 Now header is of size 100 so it reads the first 100 section of page which is the File Header.
 Next to File header is the Page Header for this Single page tables.
 Hence the BHeader file is attached below ![PAGE HEADER FORMAT](image.png)
+ the number of tables is in 103:105 part of the page
