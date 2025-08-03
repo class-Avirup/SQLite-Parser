@@ -1,5 +1,7 @@
-module github.com/codecrafters-io/sqlite-starter-go
+module github/com/codecrafters-io/sqlite-starter-go
 
-go 1.24
+go 1.16
 
-require github.com/xwb1989/sqlparser v0.0.0-20180606152119-120387863bf2
+require (
+	github.com/pingcap/parser v0.0.0-20200623164729-3a18f1e5dceb
+)
